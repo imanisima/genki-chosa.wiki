@@ -1,2 +1,3 @@
-## About Genki Chosa
-Genki Chosa, or Genki Study, is a web application for studying concepts and grammar from the げんき: An Integrated Course in Elementary Japanese (3rd Edition) book. It's an interactive way of reviewing.
+### About Genki Chosa
+---
+Genki Chosa (Genki Study) is a FREE Japanese review application for the web. It is a static site so there is no database or syncing needed. It has been developed to interactively review key grammar points and vocabulary from [Genki (げんき): 3rd Edition](https://omgjapan.com/products/genki-1-an-integrated-course-in-elementary-japanese-textbook-revised-3rd-edition).
